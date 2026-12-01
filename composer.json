@@ -25,7 +25,7 @@
     "support": {
         "issues": "https://github.com/spatie/enum/issues",
         "source": "https://github.com/spatie/enum",
-        "docs": "https://docs.spatie.be/enum"
+        "docs": "https://spatie.be/docs/enum"
     },
     "require": {
         "php": "^8.0",
